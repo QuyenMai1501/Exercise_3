@@ -1,0 +1,16 @@
+{
+    "name": "myshop/register-search-test",
+    "autoload": {
+        "psr-4": {
+            "Myshop\\RegisterSearchTest\\": "src/"
+        }
+    },
+    "authors": [
+        {
+            "name": "QuyenMai"
+        }
+    ],
+    "require-dev": {
+        "phpunit/phpunit": "^12.4"
+    }
+}
